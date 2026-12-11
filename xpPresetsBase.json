@@ -9,8 +9,7 @@
         "MINIGLOG": "ON",
         "GFLAGS": "OFF",
         "ACCELERATESPARSE": "OFF",
-        "LAPACK": "OFF",
-        "CMAKE_EXPERIMENTAL_GENERATE_SBOM": "ca494ed3-b261-4205-a01f-603c95e4cae0"
+        "LAPACK": "OFF"
       }
     }
   ],
